@@ -16,7 +16,7 @@ export default function Footer() {
             <a href="#about" className={LINK}>About</a>
             <a href="#privacy" className={LINK}>Privacy</a>
             {/* TODO: replace with your real contact address */}
-            <a href="mailto:hello@example.com" className={LINK}>Contact</a>
+            <a href="mailto:anzol8329@gmail.com" className={LINK}>Contact</a>
           </nav>
         </div>
         <p className="max-w-2xl text-xs leading-relaxed text-mute/80">
